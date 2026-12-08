@@ -21,7 +21,6 @@
         return getNightlyRate() * 0.10;
     }
 
-    @Override
     public void displayRoomDetails() {
         System.out.println("--- Suite ---");
         super.displayRoomDetails();
